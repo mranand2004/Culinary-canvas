@@ -24,6 +24,7 @@
 ## 📌 Installation & Setup  
 1. **Clone the Repository**  
    ```sh
+       https://github.com/mranand2004/Culinary-canvas.git
    ```
 2. **Navigate to the Project Directory**  
    ```sh
